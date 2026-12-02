@@ -3,3 +3,9 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .env
+
+# Veri setleri (GitHub'a yuklenmez)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
