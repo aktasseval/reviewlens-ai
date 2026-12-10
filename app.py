@@ -39,7 +39,7 @@ menu = st.sidebar.radio(
 )
 
 # ---------------------------------------------------------
-# SAYFA 1: VERİ YÜKLEME (Adım 26)
+# SAYFA 1: VERİ YÜKLEME 
 # ---------------------------------------------------------
 if menu == "Veri yükleme":
     st.title("CSV Veri Yükleme ve Analiz")
@@ -93,7 +93,7 @@ if menu == "Veri yükleme":
                 st.dataframe(sonuc_df.head(10), use_container_width=True)
 
 # ---------------------------------------------------------
-# SAYFA 2: CANLI YORUM ANALİZİ (Adım 27)
+# SAYFA 2: CANLI YORUM ANALİZİ 
 # ---------------------------------------------------------
 elif menu == "Canlı analiz":
     st.title("Canlı Yorum Analizi")
@@ -121,7 +121,7 @@ elif menu == "Canlı analiz":
 
 # Diğer sayfalar Parça 2'de buraya eklenecek
 # ---------------------------------------------------------
-# SAYFA 3: DASHBOARD (Adım 28)
+# SAYFA 3: DASHBOARD 
 # ---------------------------------------------------------
 elif menu == "Dashboard":
     st.title("Müşteri Analiz Paneli")
@@ -226,7 +226,7 @@ elif menu == "Dashboard":
             st.plotly_chart(fig_trend, use_container_width=True)
 
 # ---------------------------------------------------------
-# SAYFA 4: TÜM YORUMLAR, FİLTRELEME VE RAPOR İNDİRME (Adım 29 & 30)
+# SAYFA 4: TÜM YORUMLAR, FİLTRELEME VE RAPOR İNDİRME 
 # ---------------------------------------------------------
 elif menu == "Tüm yorumlar":
     st.title("Tüm Yorumlar ve Rapor İndirme")
@@ -355,7 +355,7 @@ elif menu == "Şikâyet analizi":
     st.dataframe(olumsuzlar, use_container_width=True)
 
 # ---------------------------------------------------------
-# SAYFA 6: MODEL BİLGİLERİ (Adım 31)
+# SAYFA 6: MODEL BİLGİLERİ 
 # ---------------------------------------------------------
 elif menu == "Model bilgileri":
     st.title("Yapay Zekâ Model Bilgileri")
@@ -398,3 +398,4 @@ elif menu == "Model bilgileri":
         markers=True
     )
     st.plotly_chart(fig_egitim, use_container_width=True)
+    
